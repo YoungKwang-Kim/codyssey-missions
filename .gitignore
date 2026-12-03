@@ -1,0 +1,5 @@
+day_*/problems/
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
